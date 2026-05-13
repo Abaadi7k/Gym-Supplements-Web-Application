@@ -1,0 +1,517 @@
+/* ================================
+   EASY CUSTOMIZATION AREA
+   Change colors here only.
+   To make neon green become red:
+   --primary-color: #ff1f1f;
+   --primary-glow: rgba(255, 31, 31, 0.35);
+================================ */
+
+:root {
+  --primary-color: #39ff14;
+  --primary-glow: rgba(57, 255, 20, 0.35);
+  --red-color: #ff204e;
+
+  --background-color: #050607;
+  --section-color: #0b0f0d;
+  --card-color: #111418;
+  --border-color: #22272e;
+
+  --text-color: #ffffff;
+  --muted-text: #a7adb7;
+
+  --font-main: Arial, Helvetica, sans-serif;
+}
+
+/* Example red theme. Uncomment this block if you want the green changed to red. */
+/*
+:root {
+  --primary-color: #ff1f1f;
+  --primary-glow: rgba(255, 31, 31, 0.35);
+  --red-color: #39ff14;
+}
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-main);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  width: 100%;
+  min-height: 82px;
+  padding: 0 4%;
+  background: rgba(5, 6, 7, 0.92);
+  border-bottom: 1px solid #141414;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-box {
+  width: 46px;
+  height: 46px;
+  background: var(--primary-color);
+  color: #000;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 25px var(--primary-glow);
+}
+
+.accent-text,
+.nav-links a.active,
+.nav-links a:hover {
+  color: var(--primary-color);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+}
+
+.nav-links a {
+  color: var(--muted-text);
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.nav-btn,
+.primary-btn,
+.product-bottom button,
+.contact-form button,
+.newsletter button {
+  background: var(--primary-color);
+  color: #000;
+  border: none;
+  font-weight: 800;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn {
+  padding: 16px 31px;
+}
+
+.nav-btn:hover,
+.primary-btn:hover,
+.product-bottom button:hover,
+.contact-form button:hover,
+.newsletter button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px var(--primary-glow);
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: white;
+  font-size: 25px;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.hero {
+  min-height: calc(100vh - 82px);
+  padding: 80px 4%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  background:
+    radial-gradient(circle at 75% 40%, var(--primary-glow), transparent 34%),
+    linear-gradient(90deg, #050607 0%, #080908 50%, #062406 100%);
+}
+
+.trusted-badge {
+  display: inline-block;
+  color: var(--primary-color);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255,255,255,0.04);
+  border-radius: 999px;
+  padding: 8px 19px;
+  margin-bottom: 30px;
+  font-weight: 800;
+}
+
+.hero h1 {
+  font-size: clamp(54px, 7vw, 104px);
+  line-height: 0.95;
+  font-weight: 400;
+  margin-bottom: 32px;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  color: var(--primary-color);
+}
+
+.hero h1 .red-word {
+  color: var(--red-color);
+}
+
+.hero p {
+  color: var(--muted-text);
+  max-width: 560px;
+  font-size: 23px;
+  line-height: 1.5;
+  margin-bottom: 42px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 18px 30px;
+  border-radius: 8px;
+  font-weight: 800;
+  display: inline-block;
+}
+
+.secondary-btn {
+  border: 1px solid var(--border-color);
+  background: rgba(255,255,255,0.03);
+  color: white;
+}
+
+.secondary-btn:hover {
+  border-color: var(--primary-color);
+}
+
+.hero-image-card {
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  overflow: hidden;
+  background: #090b0f;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+}
+
+.hero-image-card img {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  display: block;
+  opacity: 0.88;
+}
+
+.features,
+.products,
+.about-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.features {
+  grid-template-columns: repeat(4, 1fr);
+  padding: 70px 4%;
+  background: #070808;
+}
+
+.feature-card,
+.product-card,
+.cart-box,
+.about-grid div {
+  background: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 26px;
+  transition: 0.3s;
+}
+
+.feature-card:hover,
+.product-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--primary-color);
+}
+
+.feature-card h3,
+.product-card h3,
+.about-grid h3 {
+  margin-bottom: 12px;
+}
+
+.feature-card p,
+.product-card p,
+.about p,
+.contact p,
+.newsletter p,
+footer p {
+  color: var(--muted-text);
+  line-height: 1.6;
+}
+
+.section,
+.cart-section,
+.about,
+.contact,
+.newsletter {
+  padding: 90px 4%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.small-title {
+  color: var(--primary-color);
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.section-heading h2,
+.about h2,
+.contact h2,
+.newsletter h2 {
+  font-size: clamp(36px, 5vw, 58px);
+  margin-bottom: 14px;
+}
+
+.section-heading p {
+  color: var(--muted-text);
+}
+
+.products {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.product-bottom {
+  margin-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-bottom span {
+  color: var(--primary-color);
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.product-bottom button {
+  padding: 12px 15px;
+}
+
+.cart-section {
+  background: var(--section-color);
+}
+
+.cart-box {
+  max-width: 760px;
+  margin: auto;
+}
+
+.cart-box ul {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.cart-box li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cart-box li button {
+  background: transparent;
+  color: var(--red-color);
+  border: none;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  background: #070808;
+}
+
+.about-grid {
+  grid-template-columns: 1fr;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 60px;
+  background: var(--section-color);
+}
+
+.contact-details {
+  margin-top: 30px;
+}
+
+.contact-details p {
+  margin-bottom: 14px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.newsletter input {
+  width: 100%;
+  background: #080a0d;
+  border: 1px solid var(--border-color);
+  color: white;
+  border-radius: 10px;
+  padding: 18px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.newsletter input:focus {
+  border-color: var(--primary-color);
+}
+
+.contact-form button {
+  padding: 18px;
+}
+
+.newsletter {
+  text-align: center;
+  background: radial-gradient(circle, var(--primary-glow), transparent 60%);
+}
+
+.newsletter div {
+  max-width: 650px;
+  margin: 28px auto 0;
+  display: flex;
+  gap: 12px;
+}
+
+.newsletter button {
+  padding: 0 28px;
+}
+
+footer {
+  padding: 60px 4%;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 35px;
+  background: #030303;
+  border-top: 1px solid var(--border-color);
+}
+
+footer a {
+  display: block;
+  color: var(--muted-text);
+  margin: 10px 0;
+}
+
+footer a:hover {
+  color: var(--primary-color);
+}
+
+@media (max-width: 950px) {
+  .nav-links,
+  .nav-btn {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links.show {
+    display: flex;
+    position: absolute;
+    top: 82px;
+    left: 0;
+    width: 100%;
+    background: #050607;
+    flex-direction: column;
+    padding: 25px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .hero,
+  .about,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .features,
+  .products,
+  footer {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-image-card img {
+    height: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .features,
+  .products,
+  footer {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 55px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .newsletter div {
+    flex-direction: column;
+  }
+
+  .newsletter button {
+    padding: 16px;
+  }
+}

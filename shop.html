@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | FitFuel Premium Supplements</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-box">⚡</span>
+      <span>FIT<span class="accent-text">FUEL</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">About Us</a>
+      <a href="index.html#contact">Contact Us</a>
+    </nav>
+
+    <a href="#products" class="nav-btn">Shop Now</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="shop-hero">
+      <div class="hero-content">
+        <div class="trusted-badge">⚡ Premium Fitness Nutrition</div>
+
+        <h1>
+          Shop <span>Supplements</span><br />
+          Built for <span class="red-word">Performance</span>
+        </h1>
+
+        <p>
+          Browse protein, creatine, pre-workout, recovery products and daily fitness
+          essentials. Choose the right supplement for your training goal.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="primary-btn">View Products →</a>
+          <a href="#cart" class="secondary-btn">Go to Cart</a>
+        </div>
+      </div>
+
+      <div class="hero-image-card">
+        <img
+          src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=1200&q=80"
+          alt="Fitness supplements"
+        />
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <h3>Protein</h3>
+        <p>Support muscle growth and daily nutrition.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Creatine</h3>
+        <p>Increase strength and training power.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Pre-Workout</h3>
+        <p>Boost energy, focus and performance.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Recovery</h3>
+        <p>Recover better after hard gym sessions.</p>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <p class="small-title">SHOP PRODUCTS</p>
+        <h2>Premium Gym Supplements</h2>
+        <p>Pick your favourite products and add them to your cart.</p>
+      </div>
+
+      <div class="products">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=800&q=80" alt="Whey Protein" />
+          <h3>Whey Protein Powder</h3>
+          <p>High protein formula for lean muscle growth.</p>
+          <div class="product-bottom">
+            <span>$39.99</span>
+            <button onclick="addToCart('Whey Protein Powder', 39.99)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=800&q=80" alt="Creatine" />
+          <h3>Creatine Monohydrate</h3>
+          <p>Strength and power support for daily training.</p>
+          <div class="product-bottom">
+            <span>$24.99</span>
+            <button onclick="addToCart('Creatine Monohydrate', 24.99)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&w=800&q=80" alt="Pre Workout" />
+          <h3>Pre-Workout Booster</h3>
+          <p>Energy and focus before your workout.</p>
+          <div class="product-bottom">
+            <span>$29.99</span>
+            <button onclick="addToCart('Pre-Workout Booster', 29.99)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="Mass Gainer" />
+          <h3>Mass Gainer</h3>
+          <p>Calories and protein for bulking plans.</p>
+          <div class="product-bottom">
+            <span>$49.99</span>
+            <button onclick="addToCart('Mass Gainer', 49.99)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1550572017-edd951aa8f72?auto=format&fit=crop&w=800&q=80" alt="BCAA" />
+          <h3>BCAA Recovery</h3>
+          <p>Helps support recovery after training.</p>
+          <div class="product-bottom">
+            <span>$19.99</span>
+            <button onclick="addToCart('BCAA Recovery', 19.99)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=800&q=80" alt="Multivitamin" />
+          <h3>Multivitamin Tablets</h3>
+          <p>Daily vitamin support for fitness lifestyle.</p>
+          <div class="product-bottom">
+            <span>$14.99</span>
+            <button onclick="addToCart('Multivitamin Tablets', 14.99)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800&q=80" alt="Fat Burner" />
+          <h3>Fat Burner Capsules</h3>
+          <p>Support your cutting and weight loss journey.</p>
+          <div class="product-bottom">
+            <span>$34.99</span>
+            <button onclick="addToCart('Fat Burner Capsules', 34.99)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1571019613914-85f342c6a11e?auto=format&fit=crop&w=800&q=80" alt="Shaker Bottle" />
+          <h3>FitFuel Shaker Bottle</h3>
+          <p>Easy mixing bottle for gym and daily use.</p>
+          <div class="product-bottom">
+            <span>$9.99</span>
+            <button onclick="addToCart('FitFuel Shaker Bottle', 9.99)">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1605296867424-35fc25c9212a?auto=format&fit=crop&w=800&q=80" alt="Protein Bar" />
+          <h3>Protein Bar Pack</h3>
+          <p>Quick snack with protein for busy days.</p>
+          <div class="product-bottom">
+            <span>$12.99</span>
+            <button onclick="addToCart('Protein Bar Pack', 12.99)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cart-section" id="cart">
+      <div class="section-heading">
+        <p class="small-title">YOUR CART</p>
+        <h2>Shopping Cart</h2>
+        <p>Your selected supplements will appear below.</p>
+      </div>
+
+      <div class="cart-box">
+        <ul id="cartItems"></ul>
+        <h3>Total: $<span id="cartTotal">0.00</span></h3>
+        <button class="primary-btn" onclick="clearCart()">Clear Cart</button>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <h2>Get Gym Offers</h2>
+      <p>Subscribe for supplement discounts, fitness tips and new product updates.</p>
+      <div>
+        <input type="email" placeholder="Enter your email" />
+        <button>Subscribe</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <h2>FIT<span class="accent-text">FUEL</span></h2>
+      <p>Premium supplements for strength, performance and recovery.</p>
+    </div>
+
+    <div>
+      <h3>Company</h3>
+      <a href="about.html">About Us</a>
+      <a href="shop.html">Shop</a>
+      <a href="index.html#contact">Contact Us</a>
+    </div>
+
+    <div>
+      <h3>Support</h3>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Help Center</a>
+    </div>
+
+    <div>
+      <h3>Social</h3>
+      <p>Instagram · Facebook · TikTok</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
